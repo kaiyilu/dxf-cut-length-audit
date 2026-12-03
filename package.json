@@ -1,0 +1,41 @@
+{
+  "name": "dxf-cut-length-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/ESM AutoCAD DXF cut-length, bulge-arc, pierce-count & open-loop auditor for laser cutting quotes",
+  "type": "module",
+  "main": "./src/dxf-audit.mjs",
+  "types": "./src/dxf-audit.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/dxf-audit.d.ts",
+      "import": "./src/dxf-audit.mjs"
+    }
+  },
+  "bin": {
+    "dxf-audit": "./bin/dxf-audit.mjs"
+  },
+  "scripts": {
+    "test": "node test/run-test.mjs",
+    "demo": "node bin/dxf-audit.mjs examples/bracket-sample.dxf --quote"
+  },
+  "keywords": [
+    "dxf",
+    "laser-cutting",
+    "cad",
+    "cnc",
+    "typescript",
+    "geometry",
+    "cut-length",
+    "manufacturing"
+  ],
+  "author": "David Shen <support@lasercuttingcostcalculator.com>",
+  "license": "MIT",
+  "homepage": "https://lasercuttingcostcalculator.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaiyilu/dxf-cut-length-audit.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
