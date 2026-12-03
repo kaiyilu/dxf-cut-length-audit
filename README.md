@@ -5,9 +5,10 @@ Zero-dependency TypeScript & ESM reference implementation for auditing 2D AutoCA
 Computes exact **cut path length** (including `LWPOLYLINE` group-code `42` bulge arcs and Cox–de Boor `SPLINE` sampling), **outer vs. inner contour classification**, **pierce count**, **bounding box**, **duplicate overlapping segment removal**, **`$INSUNITS` unit-safety checks**, and **open-contour gap detection (`> 0.05 mm`)**—with zero npm runtime dependencies.
 
 > **Want a full browser UI with visual blueprint inspection, OCS extrusion normals, `BLOCK`/`INSERT` expansion, W3C SVG2 parsing, and multi-material Fiber/CO2 quoting?**
-> Try the live zero-upload interactive tools built on this architecture:
+> Try the live zero-upload interactive tools built on this architecture, or read the full engineering walkthrough:
 > - **[LaserQuote Studio — Laser Cutting Cost Calculator](https://lasercuttingcostcalculator.com/)**
 > - **[DXF Cut Length & Perimeter Calculator](https://lasercuttingcostcalculator.com/dxf-cut-length-calculator/)**
+> - **[Dev.to Engineering Deep-Dive: Parsing AutoCAD DXF Cut Paths, Bulge Arcs, NURBS Splines & Open Loops in the Browser](https://dev.to/kaiyilu/parsing-autocad-dxf-cut-paths-bulge-arcs-nurbs-splines-open-loops-in-the-browser-zero-fh3)**
 
 ---
 
